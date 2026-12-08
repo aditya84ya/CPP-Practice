@@ -1,25 +1,15 @@
-/*
-****
-****
-****
-****
-*/
+// 1111
+// 2222
+// 3333
+// 4444
 
-// the code goes here
-#include <iostream> 
+#include <iostream>
 using namespace std;
 int main(){
-    int n;
-   cout << "Enter a number:";
-   cin >> n;
-   int i = 1;
-   while(i<=n){
-    int j = 1;
-    while(j<=n){
-        cout << "*";
-        j += 1;
+    for(int i=1; i<=4; i++){
+        for(int j=1; j<=4; j++){
+            cout<< i << " ";
+        }
+        cout<<endl;
     }
-    cout << endl;
-    i += 1;
-   }
 }
