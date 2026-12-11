@@ -11,6 +11,6 @@ int LinearSearch(int *arr, int n, int key){
 int main(){
     int arr[8] = {1,6,8,9,5,4,3,7};
     int n = sizeof(arr)/sizeof(int);
-    cout << LinearSearch(arr, n, 5);
+    cout << LinearSearch(arr, n, 5) << endl;
     return 0;
 }
